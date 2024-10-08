@@ -1,0 +1,1 @@
+# 1. stretnutie so zadavatelom
